@@ -221,13 +221,13 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
                         <div style={{ display: 'flex', flexDirection: 'column', gap: '6px', marginBottom: '12px' }}>
                           <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.9rem', color: 'var(--text-main)' }}>
                             <div style={{ width: '8px', height: '8px', borderRadius: '50%', background: 'var(--accent-cyan)' }} />
-                            <strong style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                            <strong className="rs-route-name">
                               {ride.origin || ride.pickupLocation || 'Origin'}
                             </strong>
                           </div>
                           <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.9rem', color: 'var(--text-main)' }}>
                             <div style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#10b981' }} />
-                            <strong style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                            <strong className="rs-route-name">
                               {ride.destination || ride.dropoffLocation || 'Destination'}
                             </strong>
                           </div>
@@ -277,24 +277,24 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
                 </div>
               ) : (
                 <form onSubmit={handleJoinWaitlist} style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
-                  <div style={{ display: 'flex', gap: '10px', justifyContent: 'center', marginBottom: '4px' }}>
+                  <div className="rs-waitlist-roles">
                     <button
                       type="button"
                       className={`btn btn-sm ${wlRole === 'PASSENGER' ? 'btn-primary' : 'btn-secondary'}`}
                       onClick={() => setWlRole('PASSENGER')}
                     >
-                      I Want to Ride (Passenger)
+                      I want to ride
                     </button>
                     <button
                       type="button"
                       className={`btn btn-sm ${wlRole === 'DRIVER' ? 'btn-primary' : 'btn-secondary'}`}
                       onClick={() => setWlRole('DRIVER')}
                     >
-                      I Want to Drive (Driver)
+                      I want to drive
                     </button>
                   </div>
 
-                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '12px' }}>
+                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 180px), 1fr))', gap: '12px' }}>
                     <input
                       type="text"
                       className="form-input"
@@ -340,7 +340,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
       {/* Live Stats Ticker (100% Database Driven) */}
       <section style={{ borderTop: '1px solid var(--border-subtle)', borderBottom: '1px solid var(--border-subtle)', background: 'var(--bg-secondary)', padding: '36px 0' }}>
         <div className="container">
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '24px', textAlign: 'center' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 200px), 1fr))', gap: '24px', textAlign: 'center' }}>
             <div>
               <div style={{ fontSize: '2.4rem', fontWeight: 800, color: 'var(--text-main)' }}>
                 {stats.registeredUsers != null ? `${stats.registeredUsers}` : '0'}
@@ -378,7 +378,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
             <p className="section-desc">Zero friction carpooling whether you are driving or hitching a ride.</p>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '28px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))', gap: '28px' }}>
             <div className="card-glass">
               <div style={{ width: '52px', height: '52px', borderRadius: '12px', background: 'rgba(35, 74, 204, 0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '20px' }}>
                 <Search size={26} color="var(--accent-cyan)" />
@@ -424,7 +424,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
             <p className="section-desc">Whether you own a car or need a comfortable seat, RideShare delivers unbeatable value.</p>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(340px, 1fr))', gap: '32px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 340px), 1fr))', gap: '32px' }}>
             {/* Riders */}
             <div className="card-glass" style={{ borderTop: '3px solid var(--accent-cyan)' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '20px' }}>
@@ -481,8 +481,8 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
       {/* Safety First Guarantee */}
       <section className="section">
         <div className="container">
-          <div className="card-glass" style={{ background: 'linear-gradient(135deg, rgba(17, 26, 45, 0.9) 0%, rgba(12, 18, 32, 0.95) 100%)', padding: '48px 36px' }}>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '36px', alignItems: 'center' }}>
+          <div className="card-glass rs-light-callout" style={{ padding: '48px 36px' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))', gap: '36px', alignItems: 'center' }}>
               <div>
                 <div className="section-tag" style={{ background: 'rgba(16, 185, 129, 0.1)', borderColor: 'rgba(16, 185, 129, 0.3)', color: '#10b981' }}>
                   <ShieldCheck size={14} /> Zero Compromise Safety
@@ -507,7 +507,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate }) => {
                 </div>
               </div>
 
-              <div style={{ textAlign: 'center', background: 'rgba(0,0,0,0.25)', padding: '36px', borderRadius: '16px', border: '1px solid var(--border-subtle)' }}>
+              <div style={{ textAlign: 'center', background: 'var(--bg-primary)', padding: 'clamp(16px, 4vw, 36px)', borderRadius: '16px', border: '1px solid var(--border-subtle)' }}>
                 <Leaf size={48} color="var(--success)" style={{ marginBottom: '16px' }} />
                 <h3 style={{ marginBottom: '8px' }}>Sustainable Urban Transit</h3>
                 <p style={{ fontSize: '0.92rem', marginBottom: '20px' }}>

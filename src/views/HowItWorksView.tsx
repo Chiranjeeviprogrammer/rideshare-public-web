@@ -29,7 +29,7 @@ export const HowItWorksView: React.FC<HowItWorksViewProps> = ({ onNavigate }) =>
             <h2>The Passenger / Rider Experience</h2>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '24px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))', gap: '24px' }}>
             <div className="card-glass">
               <span className="badge badge-cyan" style={{ marginBottom: '14px' }}>Step 1</span>
               <h3 style={{ fontSize: '1.25rem', marginBottom: '8px' }}>Register & Search</h3>
@@ -73,7 +73,7 @@ export const HowItWorksView: React.FC<HowItWorksViewProps> = ({ onNavigate }) =>
             <h2>The Vehicle Owner / Driver Experience</h2>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '24px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))', gap: '24px' }}>
             <div className="card-glass">
               <span className="badge badge-emerald" style={{ marginBottom: '14px' }}>Step 1</span>
               <h3 style={{ fontSize: '1.25rem', marginBottom: '8px' }}>Submit Documents</h3>
@@ -119,7 +119,7 @@ export const HowItWorksView: React.FC<HowItWorksViewProps> = ({ onNavigate }) =>
             We believe in complete mathematical transparency. We do not take hidden cuts from fuel allowances or inflate prices dynamically.
           </p>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '24px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))', gap: '24px' }}>
             <div style={{ background: 'rgba(35,74,204,0.03)', padding: '24px', borderRadius: '12px', border: '1px solid var(--border-subtle)' }}>
               <div style={{ color: 'var(--accent-cyan)', fontWeight: 700, fontSize: '1.1rem', marginBottom: '12px' }}>
                 Example Fare Calculation

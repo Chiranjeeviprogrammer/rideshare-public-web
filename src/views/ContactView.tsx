@@ -64,7 +64,7 @@ export const ContactView: React.FC = () => {
           </p>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '40px' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))', gap: '40px' }}>
           {/* Contact Details & SLA */}
           <div>
             <div className="card-glass" style={{ marginBottom: '24px' }}>
@@ -150,7 +150,7 @@ export const ContactView: React.FC = () => {
             )}
 
             <form onSubmit={handleSubmit}>
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
+              <div className="rs-form-row">
                 <div className="form-group">
                   <label className="form-label">Full Name *</label>
                   <input 
@@ -175,7 +175,7 @@ export const ContactView: React.FC = () => {
                 </div>
               </div>
 
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
+              <div className="rs-form-row">
                 <div className="form-group">
                   <label className="form-label">Phone (Optional)</label>
                   <input 

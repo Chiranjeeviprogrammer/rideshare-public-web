@@ -39,7 +39,7 @@ export const BecomeDriverView: React.FC<BecomeDriverViewProps> = ({ onNavigate }
             <h2 style={{ fontSize: '1.5rem', margin: 0 }}>Driver Earnings Calculator</h2>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '36px', alignItems: 'center' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))', gap: '36px', alignItems: 'center' }}>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
               <div>
                 <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '8px' }}>
@@ -115,7 +115,7 @@ export const BecomeDriverView: React.FC<BecomeDriverViewProps> = ({ onNavigate }
             <p className="section-desc">To maintain the highest standard of safety, every vehicle owner must meet these requirements.</p>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '20px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))', gap: '20px' }}>
             <div className="card-glass" style={{ padding: '24px' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '12px', color: 'var(--accent-cyan)' }}>
                 <FileText size={22} />
@@ -151,8 +151,8 @@ export const BecomeDriverView: React.FC<BecomeDriverViewProps> = ({ onNavigate }
         </div>
 
         {/* Secure Document Submission Guidance */}
-        <div className="card-glass" style={{ background: 'linear-gradient(135deg, rgba(14, 25, 48, 0.95) 0%, rgba(10, 16, 30, 0.95) 100%)', border: '1px solid rgba(35, 74, 204, 0.3)', padding: '40px' }}>
-          <div style={{ display: 'flex', alignItems: 'flex-start', gap: '20px' }}>
+        <div className="card-glass rs-light-callout" style={{ border: '1px solid rgba(35, 74, 204, 0.3)', padding: '40px' }}>
+          <div className="rs-driver-callout-content" style={{ display: 'flex', alignItems: 'flex-start', gap: '20px' }}>
             <div style={{ width: '48px', height: '48px', borderRadius: '12px', background: 'rgba(35, 74, 204, 0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
               <ShieldAlert size={26} color="var(--accent-cyan)" />
             </div>

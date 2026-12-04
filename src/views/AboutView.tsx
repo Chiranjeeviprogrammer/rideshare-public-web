@@ -33,7 +33,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate: _onNavigate })
 
         {/* Vision Statement */}
         <div className="card-glass" style={{ maxWidth: '960px', margin: '0 auto 64px', padding: '40px' }}>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '32px', alignItems: 'center' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))', gap: '32px', alignItems: 'center' }}>
             <div>
               <span className="badge badge-cyan" style={{ marginBottom: '16px' }}>The Core Philosophy</span>
               <h2 style={{ fontSize: '1.6rem', marginBottom: '16px' }}>Shared Transit Built on Absolute Trust</h2>
@@ -59,7 +59,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate: _onNavigate })
             <p className="section-desc">Principles guiding our platform engineering, business rules, and security controls.</p>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '24px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))', gap: '24px' }}>
             <div className="card-glass">
               <ShieldCheck size={32} color="var(--accent-cyan)" style={{ marginBottom: '16px' }} />
               <h3 style={{ fontSize: '1.25rem', marginBottom: '10px' }}>Rigorous Verification</h3>
@@ -105,7 +105,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate: _onNavigate })
             RideShare is actively serving key technology corridors and intercity arterial highways:
           </p>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '16px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 220px), 1fr))', gap: '16px' }}>
             <div style={{ background: 'rgba(35,74,204,0.03)', padding: '16px', borderRadius: '10px', border: '1px solid var(--border-subtle)' }}>
               <strong style={{ color: 'var(--text-main)', display: 'block', marginBottom: '4px' }}>Hyderabad Metro</strong>
               <span style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>HITEC City • Gachibowli • Madhapur • Secunderabad • Shamshabad Airport</span>

@@ -546,3 +546,36 @@ a {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+/* Prevent cramped public pages from clipping at phone widths. */
+.rs-form-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.rs-form-row > *, .rs-hero > *, .footer-grid > *, .form-group { min-width: 0; }
+.rs-waitlist-roles { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 4px; }
+.rs-route-name { min-width: 0; overflow-wrap: anywhere; }
+.rs-light-callout { background: linear-gradient(135deg, var(--bg-tertiary), var(--bg-primary)); }
+.rs-light-callout .btn svg { flex-shrink: 0; }
+@media (max-width: 1120px) {
+  .nav-menu, .nav-actions .btn-portal { display: none; }
+  .mobile-toggle { display: inline-flex; }
+}
+@media (max-width: 650px) {
+  .container { padding-inline: clamp(14px, 4vw, 20px); }
+  .brand-link { gap: 8px; font-size: 1.25rem; }
+  .brand-logo { width: 32px; height: 32px; flex: 0 0 32px; }
+  .nav-container { gap: 8px; height: 64px; }
+  .nav-actions { gap: 5px; }
+  .nav-actions .btn { padding-inline: 8px; font-size: .85rem; }
+  .nav-actions .btn svg { display: none; }
+  .mobile-toggle { align-items: center; justify-content: center; min-height: 44px; min-width: 44px; padding: 5px; }
+  .mobile-drawer { max-height: calc(100dvh - 64px); overflow-y: auto; padding: 14px 20px; gap: 6px; }
+  .mobile-drawer.open { gap: 6px; }
+  .card-glass { padding: clamp(16px, 4vw, 24px); }
+  .rs-light-callout { padding: 18px !important; }
+  .rs-driver-callout-content { flex-direction: column; gap: 12px !important; }
+  .rs-form-row { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .form-input, .form-select, .form-textarea { font-size: 1rem; min-width: 0; }
+  .card-glass .btn, .footer-link { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+  .card-glass .btn { min-height: 44px; padding-inline: 14px; }
+  .rs-waitlist-roles > button { flex: 1 1 135px; }
+  .footer-col, .footer-bottom { overflow-wrap: anywhere; }
+}
