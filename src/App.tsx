@@ -39,9 +39,9 @@ export function App() {
   // Update dynamic page title
   useEffect(() => {
     const titleMap: Record<string, string> = {
-      'home': 'RideShare - Verified Daily Carpooling & Intercity Rides',
+      'home': 'RideShare | Intercity carpooling and shared rides',
       'how-it-works': 'How It Works - Transparent Carpool Matching | RideShare',
-      'become-driver': 'Become a Driver - Offset 85% Commute Fuel | RideShare',
+      'become-driver': 'Offer spare seats on your planned trip | RideShare',
       'about': 'About Us - Urban Sustainability & Mission | RideShare',
       'contact': 'Contact Us - Help Desk & Support | RideShare',
       'faqs': 'Help Center & Frequently Asked Questions | RideShare',
@@ -51,7 +51,7 @@ export function App() {
       'driver-terms': 'Driver Terms & Conditions (Draft) | RideShare',
     };
 
-    document.title = titleMap[currentView] || 'RideShare - Verified Carpooling Platform';
+    document.title = titleMap[currentView] || 'RideShare | Intercity carpooling';
   }, [currentView]);
 
   const renderView = () => {

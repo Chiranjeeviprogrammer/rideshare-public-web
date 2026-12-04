@@ -1,7 +1,6 @@
+# The effective robots.txt is at the GitHub Pages host root.
+# This project copy points to the public website's sitemap.
 User-agent: *
 Allow: /
-Disallow: /admin
-Disallow: /api/
-Disallow: /documents/
 
-Sitemap: https://rideshare.com/sitemap.xml
+Sitemap: https://chiranjeeviprogrammer.github.io/rideshare-public-web/sitemap.xml
