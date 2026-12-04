@@ -1,5 +1,5 @@
 import React from 'react';
-import { Car, Menu, X, ShieldCheck } from 'lucide-react';
+import { BookOpen, Menu, X, ShieldCheck } from 'lucide-react';
 
 interface NavbarProps {
   currentView: string;
@@ -58,17 +58,13 @@ export const Navbar: React.FC<NavbarProps> = ({ currentView, onNavigate }) => {
           >
             <ShieldCheck size={16} /> Driver Onboarding
           </button>
-          <button
-            type="button"
-            className="btn btn-primary btn-sm"
-            onClick={() => handleNav('home')}
-          >
-            <Car size={16} /> Find Rides
-          </button>
+          <a className="btn btn-secondary btn-sm" href={import.meta.env.BASE_URL + 'guides/'}>
+            <BookOpen size={16} aria-hidden /> Explore
+          </a>
           <button
             type="button"
             className="mobile-toggle"
-            aria-label="Toggle navigation menu"
+            aria-label="Toggle navigation menu" aria-expanded={mobileOpen} aria-controls="public-mobile-nav"
             onClick={() => setMobileOpen(!mobileOpen)}
           >
             {mobileOpen ? <X size={24} /> : <Menu size={24} />}
@@ -77,7 +73,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentView, onNavigate }) => {
       </div>
 
       {mobileOpen && (
-        <div className="mobile-drawer open">
+        <div className="mobile-drawer open" id="public-mobile-nav">
           {navItems.map((item) => (
             <button
               key={item.id}

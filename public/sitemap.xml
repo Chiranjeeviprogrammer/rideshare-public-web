@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://chiranjeeviprogrammer.github.io/rideshare-public-web/</loc>
-  </url>
+  <url><loc>https://chiranjeeviprogrammer.github.io/rideshare-public-web/</loc></url>
+  <url><loc>https://chiranjeeviprogrammer.github.io/rideshare-public-web/guides/</loc></url>
+  <url><loc>https://chiranjeeviprogrammer.github.io/rideshare-public-web/guides/first-carpool/</loc></url>
+  <url><loc>https://chiranjeeviprogrammer.github.io/rideshare-public-web/guides/offer-spare-seats/</loc></url>
+  <url><loc>https://chiranjeeviprogrammer.github.io/rideshare-public-web/guides/splitting-trip-costs/</loc></url>
 </urlset>
