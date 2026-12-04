@@ -6,7 +6,7 @@ const LegalDisclaimer: React.FC = () => (
     <AlertTriangle size={24} style={{ flexShrink: 0 }} />
     <div>
       <strong>Notice: Pre-Production Legal Draft</strong>
-      <p style={{ margin: 0, fontSize: '0.84rem', color: '#fef3c7' }}>
+      <p style={{ margin: 0, fontSize: '0.84rem', color: 'var(--warning)' }}>
         This document represents an initial operational draft intended to describe current platform mechanics. It requires formal review and customization by qualified legal counsel in your operating jurisdiction before live commercial enforcement.
       </p>
     </div>

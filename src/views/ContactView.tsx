@@ -71,11 +71,11 @@ export const ContactView: React.FC = () => {
               <h3 style={{ marginBottom: '20px' }}>Official Support Channels</h3>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: '14px' }}>
-                  <div style={{ width: '40px', height: '40px', borderRadius: '10px', background: 'rgba(0, 229, 255, 0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+                  <div style={{ width: '40px', height: '40px', borderRadius: '10px', background: 'rgba(35, 74, 204, 0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
                     <Mail size={20} color="var(--accent-cyan)" />
                   </div>
                   <div>
-                    <strong style={{ color: '#fff', display: 'block', fontSize: '0.95rem' }}>Email Inquiries</strong>
+                    <strong style={{ color: 'var(--text-main)', display: 'block', fontSize: '0.95rem' }}>Email Inquiries</strong>
                     <a href={`mailto:${settings?.supportEmail || 'support@rideshare.com'}`} style={{ color: 'var(--accent-cyan)', fontSize: '0.9rem' }}>
                       {settings?.supportEmail || 'support@rideshare.com'}
                     </a>
@@ -85,10 +85,10 @@ export const ContactView: React.FC = () => {
 
                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: '14px' }}>
                   <div style={{ width: '40px', height: '40px', borderRadius: '10px', background: 'rgba(16, 185, 129, 0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
-                    <Phone size={20} color="#10b981" />
+                    <Phone size={20} color="var(--success)" />
                   </div>
                   <div>
-                    <strong style={{ color: '#fff', display: 'block', fontSize: '0.95rem' }}>Hotline / Emergency Support</strong>
+                    <strong style={{ color: 'var(--text-main)', display: 'block', fontSize: '0.95rem' }}>Hotline / Emergency Support</strong>
                     <a href={`tel:${settings?.supportPhone || '+91 98765 43210'}`} style={{ color: '#10b981', fontSize: '0.9rem' }}>
                       {settings?.supportPhone || '+91 98765 43210'}
                     </a>
@@ -101,8 +101,8 @@ export const ContactView: React.FC = () => {
                     <MapPin size={20} color="#f59e0b" />
                   </div>
                   <div>
-                    <strong style={{ color: '#fff', display: 'block', fontSize: '0.95rem' }}>Registered Operations Office</strong>
-                    <p style={{ fontSize: '0.9rem', color: '#fff', marginTop: '2px' }}>
+                    <strong style={{ color: 'var(--text-main)', display: 'block', fontSize: '0.95rem' }}>Registered Operations Office</strong>
+                    <p style={{ fontSize: '0.9rem', color: 'var(--text-main)', marginTop: '2px' }}>
                       {settings?.officeAddress || 'Cyber City, HITEC City, Hyderabad, TG 500081'}
                     </p>
                   </div>
@@ -110,10 +110,10 @@ export const ContactView: React.FC = () => {
               </div>
             </div>
 
-            <div className="card-glass" style={{ background: 'rgba(14, 23, 42, 0.5)' }}>
+            <div className="card-glass" style={{ background: 'var(--bg-secondary)' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '12px' }}>
                 <Clock size={18} color="var(--accent-cyan)" />
-                <h4 style={{ margin: 0, color: '#fff' }}>Service Level Agreement (SLA)</h4>
+                <h4 style={{ margin: 0, color: 'var(--text-main)' }}>Service Level Agreement (SLA)</h4>
               </div>
               <p style={{ fontSize: '0.88rem', lineHeight: '1.6' }}>
                 Critical trip and payment issues are prioritized and reviewed by on-duty administrators within 60 minutes. General feedback and partnership inquiries receive replies within 24 business hours.
@@ -133,7 +133,7 @@ export const ContactView: React.FC = () => {
                 <div style={{ display: 'flex', alignItems: 'center', gap: '10px', color: '#10b981', fontWeight: 700, marginBottom: '6px' }}>
                   <CheckCircle size={20} /> Inquiry Successfully Dispatched!
                 </div>
-                <p style={{ color: '#fff', fontSize: '0.92rem' }}>
+                <p style={{ color: 'var(--text-main)', fontSize: '0.92rem' }}>
                   Your support ticket reference is <strong style={{ color: 'var(--accent-cyan)' }}>{submittedTicket.ticketNumber}</strong>.
                 </p>
                 <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)', marginTop: '4px' }}>

@@ -44,8 +44,8 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate: _onNavigate })
                 Every trip organized on RideShare reduces single-occupancy vehicles, slashes fuel expenditure by up to 70%, and directly cuts urban nitrogen and carbon emissions.
               </p>
             </div>
-            <div style={{ background: 'rgba(0, 229, 255, 0.03)', border: '1px solid var(--border-subtle)', borderRadius: '16px', padding: '28px', textAlign: 'center' }}>
-              <Leaf size={48} color="#10b981" style={{ marginBottom: '16px' }} />
+            <div style={{ background: 'rgba(35, 74, 204, 0.03)', border: '1px solid var(--border-subtle)', borderRadius: '16px', padding: '28px', textAlign: 'center' }}>
+              <Leaf size={48} color="var(--success)" style={{ marginBottom: '16px' }} />
               <div style={{ fontSize: '2.5rem', fontWeight: 800, color: '#10b981' }}>{carbonText}</div>
               <p style={{ fontSize: '0.92rem', color: 'var(--text-muted)' }}>Real Cumulative CO₂ Offset by Verified Commuters</p>
             </div>
@@ -77,7 +77,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate: _onNavigate })
             </div>
 
             <div className="card-glass">
-              <Leaf size={32} color="#10b981" style={{ marginBottom: '16px' }} />
+              <Leaf size={32} color="var(--success)" style={{ marginBottom: '16px' }} />
               <h3 style={{ fontSize: '1.25rem', marginBottom: '10px' }}>Environmental Impact</h3>
               <p style={{ fontSize: '0.9rem' }}>
                 Urban mobility accounts for over 23% of metropolitan carbon emissions. Sharing 3 seats in an active car removes 2 additional vehicles entirely from rush hour.
@@ -106,16 +106,16 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate: _onNavigate })
           </p>
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '16px' }}>
-            <div style={{ background: 'rgba(255,255,255,0.03)', padding: '16px', borderRadius: '10px', border: '1px solid var(--border-subtle)' }}>
-              <strong style={{ color: '#fff', display: 'block', marginBottom: '4px' }}>Hyderabad Metro</strong>
+            <div style={{ background: 'rgba(35,74,204,0.03)', padding: '16px', borderRadius: '10px', border: '1px solid var(--border-subtle)' }}>
+              <strong style={{ color: 'var(--text-main)', display: 'block', marginBottom: '4px' }}>Hyderabad Metro</strong>
               <span style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>HITEC City • Gachibowli • Madhapur • Secunderabad • Shamshabad Airport</span>
             </div>
-            <div style={{ background: 'rgba(255,255,255,0.03)', padding: '16px', borderRadius: '10px', border: '1px solid var(--border-subtle)' }}>
-              <strong style={{ color: '#fff', display: 'block', marginBottom: '4px' }}>Bengaluru Hub</strong>
+            <div style={{ background: 'rgba(35,74,204,0.03)', padding: '16px', borderRadius: '10px', border: '1px solid var(--border-subtle)' }}>
+              <strong style={{ color: 'var(--text-main)', display: 'block', marginBottom: '4px' }}>Bengaluru Hub</strong>
               <span style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>Electronic City • Whitefield • Outer Ring Road • Bellandur</span>
             </div>
-            <div style={{ background: 'rgba(255,255,255,0.03)', padding: '16px', borderRadius: '10px', border: '1px solid var(--border-subtle)' }}>
-              <strong style={{ color: '#fff', display: 'block', marginBottom: '4px' }}>Intercity Corridors</strong>
+            <div style={{ background: 'rgba(35,74,204,0.03)', padding: '16px', borderRadius: '10px', border: '1px solid var(--border-subtle)' }}>
+              <strong style={{ color: 'var(--text-main)', display: 'block', marginBottom: '4px' }}>Intercity Corridors</strong>
               <span style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>Hyderabad ↔ Vijayawada • Bengaluru ↔ Mysore • Pune ↔ Mumbai</span>
             </div>
           </div>

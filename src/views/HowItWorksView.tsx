@@ -23,7 +23,7 @@ export const HowItWorksView: React.FC<HowItWorksViewProps> = ({ onNavigate }) =>
         {/* Rider Journey */}
         <div style={{ marginBottom: '80px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '32px' }}>
-            <div style={{ width: '40px', height: '40px', borderRadius: '10px', background: 'rgba(0, 229, 255, 0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+            <div style={{ width: '40px', height: '40px', borderRadius: '10px', background: 'rgba(35, 74, 204, 0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
               <MapPin size={22} color="var(--accent-cyan)" />
             </div>
             <h2>The Passenger / Rider Experience</h2>
@@ -68,7 +68,7 @@ export const HowItWorksView: React.FC<HowItWorksViewProps> = ({ onNavigate }) =>
         <div style={{ marginBottom: '80px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '32px' }}>
             <div style={{ width: '40px', height: '40px', borderRadius: '10px', background: 'rgba(16, 185, 129, 0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-              <ShieldCheck size={22} color="#10b981" />
+              <ShieldCheck size={22} color="var(--success)" />
             </div>
             <h2>The Vehicle Owner / Driver Experience</h2>
           </div>
@@ -109,7 +109,7 @@ export const HowItWorksView: React.FC<HowItWorksViewProps> = ({ onNavigate }) =>
         </div>
 
         {/* Pricing & Fee Structure Breakdown */}
-        <div className="card-glass" style={{ padding: '40px', background: 'rgba(11, 17, 30, 0.95)' }}>
+        <div className="card-glass" style={{ padding: '40px', background: 'var(--bg-glass)' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '24px' }}>
             <DollarSign size={28} color="var(--accent-cyan)" />
             <h2 style={{ fontSize: '1.6rem' }}>Transparent Economics & Fee Policy</h2>
@@ -120,14 +120,14 @@ export const HowItWorksView: React.FC<HowItWorksViewProps> = ({ onNavigate }) =>
           </p>
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '24px' }}>
-            <div style={{ background: 'rgba(255,255,255,0.03)', padding: '24px', borderRadius: '12px', border: '1px solid var(--border-subtle)' }}>
+            <div style={{ background: 'rgba(35,74,204,0.03)', padding: '24px', borderRadius: '12px', border: '1px solid var(--border-subtle)' }}>
               <div style={{ color: 'var(--accent-cyan)', fontWeight: 700, fontSize: '1.1rem', marginBottom: '12px' }}>
                 Example Fare Calculation
               </div>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', fontSize: '0.95rem' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between' }}>
                   <span style={{ color: 'var(--text-muted)' }}>Passenger Ride Fare:</span>
-                  <strong style={{ color: '#fff' }}>₹400.00</strong>
+                  <strong style={{ color: 'var(--text-main)' }}>₹400.00</strong>
                 </div>
                 <div style={{ display: 'flex', justifyContent: 'space-between' }}>
                   <span style={{ color: 'var(--text-muted)' }}>Driver Share (85%):</span>
@@ -137,14 +137,14 @@ export const HowItWorksView: React.FC<HowItWorksViewProps> = ({ onNavigate }) =>
                   <span style={{ color: 'var(--text-muted)' }}>Platform Commission (15%):</span>
                   <strong style={{ color: 'var(--accent-cyan)' }}>₹60.00</strong>
                 </div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', paddingTop: '10px', borderTop: '1px solid rgba(255,255,255,0.08)' }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', paddingTop: '10px', borderTop: '1px solid rgba(35,74,204,0.08)' }}>
                   <span style={{ color: 'var(--text-muted)' }}>Fixed Service Fee:</span>
-                  <span style={{ color: '#fff' }}>₹20.00</span>
+                  <span style={{ color: 'var(--text-main)' }}>₹20.00</span>
                 </div>
               </div>
             </div>
 
-            <div style={{ background: 'rgba(255,255,255,0.03)', padding: '24px', borderRadius: '12px', border: '1px solid var(--border-subtle)' }}>
+            <div style={{ background: 'rgba(35,74,204,0.03)', padding: '24px', borderRadius: '12px', border: '1px solid var(--border-subtle)' }}>
               <div style={{ color: '#f59e0b', fontWeight: 700, fontSize: '1.1rem', marginBottom: '12px', display: 'flex', alignItems: 'center', gap: '8px' }}>
                 <AlertCircle size={18} /> Cash Rides & Commission Settlement
               </div>

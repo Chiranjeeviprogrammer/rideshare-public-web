@@ -10,7 +10,7 @@ export const NotFoundView: React.FC<{ onNavigate: (view: string) => void }> = ({
             <AlertCircle size={36} color="#ef4444" />
           </div>
           <h1 style={{ fontSize: '3rem', marginBottom: '12px' }}>404</h1>
-          <h2 style={{ fontSize: '1.4rem', marginBottom: '16px', color: '#fff' }}>Route Not Found</h2>
+          <h2 style={{ fontSize: '1.4rem', marginBottom: '16px', color: 'var(--text-main)' }}>Route Not Found</h2>
           <p style={{ marginBottom: '32px' }}>
             The page or route you are looking for does not exist or has been moved to a different destination.
           </p>

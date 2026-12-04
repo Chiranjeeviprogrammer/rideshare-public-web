@@ -83,7 +83,7 @@ export const FaqView: React.FC<{ onNavigate: (view: string) => void }> = ({ onNa
               <p>Loading questions from database...</p>
             </div>
           ) : filteredFaqs.length === 0 ? (
-            <div style={{ textAlign: 'center', padding: '40px', background: 'rgba(255,255,255,0.02)', borderRadius: '14px' }}>
+            <div style={{ textAlign: 'center', padding: '40px', background: 'rgba(35,74,204,0.02)', borderRadius: '14px' }}>
               <HelpCircle size={36} color="var(--text-dim)" style={{ marginBottom: '12px' }} />
               <p>{search ? `No questions found matching "${search}".` : 'No FAQs published yet.'}</p>
               {search && (

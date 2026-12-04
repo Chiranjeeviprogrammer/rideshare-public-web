@@ -28,10 +28,10 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
         <div className="footer-grid">
           <div className="footer-col">
             <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '16px' }}>
-              <img src="/logo.png" alt="RideShare" style={{ width: '36px', height: '36px', borderRadius: '8px' }} onError={(e) => {
+              <img src={`${import.meta.env.BASE_URL}logo.png`} alt="RideShare" style={{ width: '36px', height: '36px', borderRadius: '8px' }} onError={(e) => {
                 (e.target as HTMLElement).style.display = 'none';
               }} />
-              <span style={{ fontSize: '1.4rem', fontWeight: 800, color: '#fff' }}>RideShare</span>
+              <span style={{ fontSize: '1.4rem', fontWeight: 800, color: 'var(--text-main)' }}>RideShare</span>
             </div>
             <p style={{ fontSize: '0.92rem', marginBottom: '20px', maxWidth: '320px' }}>
               Next-generation verified community carpooling. Reducing traffic, cutting carbon footprints, and making daily intercity travel affordable.

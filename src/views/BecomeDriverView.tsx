@@ -91,7 +91,7 @@ export const BecomeDriverView: React.FC<BecomeDriverViewProps> = ({ onNavigate }
             </div>
 
             {/* Estimated Output Card */}
-            <div style={{ background: 'rgba(0, 229, 255, 0.05)', border: '1px solid rgba(0, 229, 255, 0.25)', borderRadius: '16px', padding: '30px', textAlign: 'center' }}>
+            <div style={{ background: 'rgba(35, 74, 204, 0.05)', border: '1px solid rgba(35, 74, 204, 0.25)', borderRadius: '16px', padding: '30px', textAlign: 'center' }}>
               <span style={{ fontSize: '0.85rem', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Estimated Monthly Net Payout</span>
               <div style={{ fontSize: '3rem', fontWeight: 800, color: 'var(--accent-cyan)', margin: '8px 0' }}>
                 ₹{driverShareMonthly.toLocaleString('en-IN')}
@@ -100,9 +100,9 @@ export const BecomeDriverView: React.FC<BecomeDriverViewProps> = ({ onNavigate }
                 Based on ₹{dailyGrossFare}/day passenger contributions (85% driver earnings after 15% platform fee).
               </p>
 
-              <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.88rem', borderTop: '1px solid rgba(255,255,255,0.08)', paddingTop: '14px' }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.88rem', borderTop: '1px solid rgba(35,74,204,0.08)', paddingTop: '14px' }}>
                 <span style={{ color: 'var(--text-muted)' }}>Platform Fee (15%):</span>
-                <span style={{ color: '#fff' }}>₹{commissionMonthly.toLocaleString('en-IN')}</span>
+                <span style={{ color: 'var(--text-main)' }}>₹{commissionMonthly.toLocaleString('en-IN')}</span>
               </div>
             </div>
           </div>
@@ -119,7 +119,7 @@ export const BecomeDriverView: React.FC<BecomeDriverViewProps> = ({ onNavigate }
             <div className="card-glass" style={{ padding: '24px' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '12px', color: 'var(--accent-cyan)' }}>
                 <FileText size={22} />
-                <h4 style={{ margin: 0, color: '#fff' }}>Valid Driving Licence</h4>
+                <h4 style={{ margin: 0, color: 'var(--text-main)' }}>Valid Driving Licence</h4>
               </div>
               <p style={{ fontSize: '0.9rem' }}>Permanent Light Motor Vehicle (LMV) driving licence with at least 1 year of driving validity.</p>
             </div>
@@ -127,7 +127,7 @@ export const BecomeDriverView: React.FC<BecomeDriverViewProps> = ({ onNavigate }
             <div className="card-glass" style={{ padding: '24px' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '12px', color: '#10b981' }}>
                 <ShieldCheck size={22} />
-                <h4 style={{ margin: 0, color: '#fff' }}>Vehicle Registration (RC)</h4>
+                <h4 style={{ margin: 0, color: 'var(--text-main)' }}>Vehicle Registration (RC)</h4>
               </div>
               <p style={{ fontSize: '0.9rem' }}>Valid RC certificate matching the vehicle you intend to drive with clean commercial/personal road permit.</p>
             </div>
@@ -135,7 +135,7 @@ export const BecomeDriverView: React.FC<BecomeDriverViewProps> = ({ onNavigate }
             <div className="card-glass" style={{ padding: '24px' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '12px', color: '#f59e0b' }}>
                 <Award size={22} />
-                <h4 style={{ margin: 0, color: '#fff' }}>Active Motor Insurance</h4>
+                <h4 style={{ margin: 0, color: 'var(--text-main)' }}>Active Motor Insurance</h4>
               </div>
               <p style={{ fontSize: '0.9rem' }}>Active third-party or comprehensive motor insurance policy for passenger protection.</p>
             </div>
@@ -143,7 +143,7 @@ export const BecomeDriverView: React.FC<BecomeDriverViewProps> = ({ onNavigate }
             <div className="card-glass" style={{ padding: '24px' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '12px', color: '#818cf8' }}>
                 <Smartphone size={22} />
-                <h4 style={{ margin: 0, color: '#fff' }}>RideShare Mobile App</h4>
+                <h4 style={{ margin: 0, color: 'var(--text-main)' }}>RideShare Mobile App</h4>
               </div>
               <p style={{ fontSize: '0.9rem' }}>An Android or iOS smartphone with GPS location services enabled to handle OTPs and trip tracking.</p>
             </div>
@@ -151,9 +151,9 @@ export const BecomeDriverView: React.FC<BecomeDriverViewProps> = ({ onNavigate }
         </div>
 
         {/* Secure Document Submission Guidance */}
-        <div className="card-glass" style={{ background: 'linear-gradient(135deg, rgba(14, 25, 48, 0.95) 0%, rgba(10, 16, 30, 0.95) 100%)', border: '1px solid rgba(0, 229, 255, 0.3)', padding: '40px' }}>
+        <div className="card-glass" style={{ background: 'linear-gradient(135deg, rgba(14, 25, 48, 0.95) 0%, rgba(10, 16, 30, 0.95) 100%)', border: '1px solid rgba(35, 74, 204, 0.3)', padding: '40px' }}>
           <div style={{ display: 'flex', alignItems: 'flex-start', gap: '20px' }}>
-            <div style={{ width: '48px', height: '48px', borderRadius: '12px', background: 'rgba(0, 229, 255, 0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+            <div style={{ width: '48px', height: '48px', borderRadius: '12px', background: 'rgba(35, 74, 204, 0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
               <ShieldAlert size={26} color="var(--accent-cyan)" />
             </div>
             <div>
