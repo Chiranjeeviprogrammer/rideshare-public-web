@@ -28,7 +28,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentView, onNavigate }) => {
     <header className="navbar">
       <div className="container nav-container">
         <a href="#home" onClick={(e) => { e.preventDefault(); handleNav('home'); }} className="brand-link">
-          <img src={`${import.meta.env.BASE_URL}logo.png`} alt="RideShare" className="brand-logo" onError={(e) => {
+          <img src={`${import.meta.env.BASE_URL}brand/rideshare-logo.png`} alt="" className="brand-logo" onError={(e) => {
             (e.target as HTMLElement).style.display = 'none';
           }} />
           <span className="brand-gradient">RideShare</span>

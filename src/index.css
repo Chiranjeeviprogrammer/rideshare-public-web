@@ -650,3 +650,6 @@ a {
   .rs-launch [tabindex="-1"] { scroll-margin:76px; }
 }
 @media(max-width:350px) { .launch-hero h1 { font-size:2.33rem; } }
+
+.footer-brand { display: flex; align-items: center; gap: 8px; }
+.footer-brand img { display: block; object-fit: contain; }
